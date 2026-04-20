@@ -1,0 +1,918 @@
+INFO 2026-04-18 17:43:36,392 bot 9616 248 Бот запущен
+INFO 2026-04-18 17:43:39,496 _client 9616 248 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getMe "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:43:39,552 bot 9616 248 БД готова
+INFO 2026-04-18 17:43:39,704 _client 9616 248 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/deleteWebhook "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:43:40,196 _client 9616 248 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:43:44,220 _client 9616 248 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:43:44,517 _client 9616 248 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getChatMember "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:43:44,737 _client 9616 248 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getChatMember "HTTP/1.1 400 Bad Request"
+ERROR 2026-04-18 17:43:44,738 subscription 9616 248 не проверилась подписка @verifhabbb: Chat not found
+Traceback (most recent call last):
+  File "C:\Users\Admin\Desktop\RepaBot\apps\core\subscription.py", line 18, in check_user_subscription
+    member = await bot.get_chat_member(chat_id=group, user_id=user_id)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python311\Lib\site-packages\telegram\ext\_extbot.py", line 1571, in get_chat_member
+    return await super().get_chat_member(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python311\Lib\site-packages\telegram\_bot.py", line 525, in decorator
+    result = await func(self, *args, **kwargs)  # skipcq: PYL-E1102
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python311\Lib\site-packages\telegram\_bot.py", line 3944, in get_chat_member
+    result = await self._post(
+             ^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python311\Lib\site-packages\telegram\_bot.py", line 613, in _post
+    return await self._do_post(
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python311\Lib\site-packages\telegram\ext\_extbot.py", line 340, in _do_post
+    return await super()._do_post(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python311\Lib\site-packages\telegram\_bot.py", line 641, in _do_post
+    return await request.post(
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python311\Lib\site-packages\telegram\request\_baserequest.py", line 200, in post
+    result = await self._request_wrapper(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python311\Lib\site-packages\telegram\request\_baserequest.py", line 379, in _request_wrapper
+    raise BadRequest(message)
+telegram.error.BadRequest: Chat not found
+INFO 2026-04-18 17:43:44,998 _client 9616 248 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getChat "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:43:45,131 _client 9616 248 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getChat "HTTP/1.1 400 Bad Request"
+INFO 2026-04-18 17:43:45,294 _client 9616 248 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/sendMessage "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:43:47,010 _client 9616 248 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:43:50,642 _client 9616 248 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:43:53,919 _client 9616 248 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:43:56,380 _client 9616 248 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:43:58,112 _client 9616 248 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:43:58,273 _client 9616 248 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:43:59,384 _client 9616 248 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:43:59,599 _client 9616 248 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:43:59,933 _client 9616 248 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/sendMessage "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:44:01,867 _client 9616 248 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:44:04,604 _client 9616 248 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:44:04,845 _client 9616 248 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUserProfilePhotos "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:44:05,016 _client 9616 248 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/sendPhoto "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:44:13,201 _client 9616 248 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:44:14,186 _client 9616 248 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:44:16,230 _client 9616 248 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:44:16,415 _client 9616 248 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:44:22,840 _client 9616 248 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:44:32,998 _client 9616 248 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:44:43,147 _client 9616 248 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:44:45,034 _client 9616 248 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:44:50,712 _client 9616 248 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:45:00,842 _client 9616 248 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:45:02,386 _client 9616 248 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:45:02,867 _client 9616 248 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/sendMessage "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:45:05,600 _client 9616 248 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:45:10,122 _client 9616 248 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:45:10,257 _client 9616 248 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:45:13,063 _client 9616 248 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:45:14,635 _client 9616 248 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:45:24,759 _client 9616 248 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:45:25,562 _client 9616 248 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:45:28,120 _client 9616 248 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:45:30,169 _client 9616 248 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:45:36,685 _client 9616 248 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:45:41,992 _client 9616 248 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:45:45,346 _client 9616 248 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:45:45,475 _client 9616 248 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:45:53,002 _client 9616 248 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:46:00,904 _client 9616 248 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:46:01,766 _client 9616 248 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/sendMessage "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:46:05,247 _client 9616 248 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:46:05,394 _client 9616 248 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUserProfilePhotos "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:46:05,568 _client 9616 248 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/sendPhoto "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:46:09,415 _client 9616 248 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:46:09,546 _client 9616 248 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/answerCallbackQuery "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:46:09,718 _client 9616 248 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getChatMember "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:46:09,842 _client 9616 248 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getChatMember "HTTP/1.1 400 Bad Request"
+ERROR 2026-04-18 17:46:09,843 subscription 9616 248 не проверилась подписка @verifhabbb: Chat not found
+Traceback (most recent call last):
+  File "C:\Users\Admin\Desktop\RepaBot\apps\core\subscription.py", line 18, in check_user_subscription
+    member = await bot.get_chat_member(chat_id=group, user_id=user_id)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python311\Lib\site-packages\telegram\ext\_extbot.py", line 1571, in get_chat_member
+    return await super().get_chat_member(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python311\Lib\site-packages\telegram\_bot.py", line 525, in decorator
+    result = await func(self, *args, **kwargs)  # skipcq: PYL-E1102
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python311\Lib\site-packages\telegram\_bot.py", line 3944, in get_chat_member
+    result = await self._post(
+             ^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python311\Lib\site-packages\telegram\_bot.py", line 613, in _post
+    return await self._do_post(
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python311\Lib\site-packages\telegram\ext\_extbot.py", line 340, in _do_post
+    return await super()._do_post(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python311\Lib\site-packages\telegram\_bot.py", line 641, in _do_post
+    return await request.post(
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python311\Lib\site-packages\telegram\request\_baserequest.py", line 200, in post
+    result = await self._request_wrapper(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python311\Lib\site-packages\telegram\request\_baserequest.py", line 379, in _request_wrapper
+    raise BadRequest(message)
+telegram.error.BadRequest: Chat not found
+INFO 2026-04-18 17:46:10,045 _client 9616 248 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getChat "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:46:10,177 _client 9616 248 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getChat "HTTP/1.1 400 Bad Request"
+INFO 2026-04-18 17:46:10,329 _client 9616 248 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/answerCallbackQuery "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:46:10,485 _client 9616 248 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/editMessageText "HTTP/1.1 400 Bad Request"
+INFO 2026-04-18 17:46:10,646 _client 9616 248 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/sendMessage "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:46:15,575 _client 9616 248 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:46:18,955 _client 9616 248 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:46:49,141 bot 12000 11656 Бот запущен
+INFO 2026-04-18 17:46:49,670 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getMe "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:46:49,677 bot 12000 11656 БД готова
+INFO 2026-04-18 17:46:49,790 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/deleteWebhook "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:46:50,559 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:46:56,374 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:47:06,519 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:47:07,185 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:47:11,320 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:47:14,869 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:47:18,231 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:47:18,994 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUserProfilePhotos "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:47:19,165 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/sendPhoto "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:47:20,436 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:47:23,034 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:47:23,171 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/answerCallbackQuery "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:47:23,407 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getChatMember "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:47:23,546 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getChat "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:47:23,671 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/answerCallbackQuery "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:47:23,807 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/editMessageText "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:47:29,799 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:47:30,330 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/answerCallbackQuery "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:47:30,464 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getChatMember "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:47:30,640 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/editMessageText "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:47:30,797 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getChatMember "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:47:31,248 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/sendPhoto "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:47:34,616 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:47:34,910 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/answerCallbackQuery "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:47:35,099 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/deleteMessage "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:47:35,239 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/sendMessage "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:47:37,290 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:47:37,425 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/answerCallbackQuery "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:47:37,575 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/editMessageText "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:47:39,337 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:47:39,763 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/answerCallbackQuery "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:47:39,919 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/editMessageText "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:47:42,488 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:47:42,655 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/sendMessage "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:47:44,551 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:47:44,683 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/answerCallbackQuery "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:47:44,812 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/answerCallbackQuery "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:47:44,961 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/editMessageText "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:47:45,107 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/sendMessage "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:47:45,248 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/sendMessage "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:47:45,388 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/editMessageText "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:47:47,954 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:47:48,086 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/answerCallbackQuery "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:47:48,271 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/editMessageText "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:47:49,460 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:47:49,596 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/answerCallbackQuery "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:47:49,771 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/editMessageText "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:47:50,969 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:47:51,101 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/answerCallbackQuery "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:47:51,244 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/editMessageText "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:47:52,092 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:47:52,228 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/answerCallbackQuery "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:47:52,378 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/editMessageText "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:47:52,844 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:47:53,419 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:47:53,573 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/answerCallbackQuery "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:47:53,725 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/editMessageText "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:48:03,601 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:48:03,730 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:48:08,295 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:48:13,999 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:48:15,366 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:48:20,802 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:48:21,807 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:48:25,917 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:48:27,187 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:48:27,676 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/answerCallbackQuery "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:48:27,816 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/editMessageText "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:48:31,917 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:48:32,558 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:48:33,642 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:48:34,084 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/answerCallbackQuery "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:48:34,212 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getChatMember "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:48:34,323 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/deleteMessage "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:48:34,571 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/sendPhoto "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:48:41,502 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:48:41,976 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/answerCallbackQuery "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:48:42,128 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getChatMember "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:48:42,252 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/deleteMessage "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:48:42,400 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/sendMessage "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:48:51,639 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:48:58,977 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:49:09,096 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:49:10,092 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:49:10,698 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/answerCallbackQuery "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:49:10,856 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getChatMember "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:49:10,981 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/deleteMessage "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:49:11,268 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/sendPhoto "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:49:12,349 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:49:12,479 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/answerCallbackQuery "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:49:12,620 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getChatMember "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:49:12,740 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/deleteMessage "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:49:12,894 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/sendMessage "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:49:22,467 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:49:23,511 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:49:24,063 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/sendMessage "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:49:26,986 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:49:31,605 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:49:41,722 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:49:43,644 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:49:53,771 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:49:53,884 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:49:55,804 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:50:04,524 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:50:08,767 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:50:16,680 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+ERROR 2026-04-18 17:50:16,724 bot 12000 11656 Exception while handling an update:
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python311\Lib\site-packages\telegram\ext\_application.py", line 1234, in process_update
+    await coroutine
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python311\Lib\site-packages\telegram\ext\_basehandler.py", line 157, in handle_update
+    return await self.callback(update, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\Desktop\RepaBot\handlers\reputation.py", line 456, in handle_reputation_text
+    await handle_reputation_command(update, context)
+  File "C:\Users\Admin\Desktop\RepaBot\handlers\reputation.py", line 329, in handle_reputation_command
+    result = await process_single_reputation(update, context, line, photo_file_id, media_type, chat, user, group, is_forwarded=is_forwarded)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\Desktop\RepaBot\handlers\reputation.py", line 202, in process_single_reputation
+    success = await db.add_reputation(user.id, target_user.id, value, chat.id, comment, photo_file_id, media_type)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\Desktop\RepaBot\apps\core\models.py", line 255, in add_reputation
+    await db.execute('''
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python311\Lib\site-packages\aiosqlite\core.py", line 190, in execute
+    cursor = await self._execute(self._conn.execute, sql, parameters)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python311\Lib\site-packages\aiosqlite\core.py", line 133, in _execute
+    return await future
+           ^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python311\Lib\site-packages\aiosqlite\core.py", line 106, in run
+    result = function()
+             ^^^^^^^^^^
+sqlite3.OperationalError: no such column: value
+INFO 2026-04-18 17:50:17,254 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/sendMessage "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:50:26,797 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:50:36,416 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:50:37,976 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:50:48,123 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:50:58,240 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:51:08,362 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:51:17,704 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+ERROR 2026-04-18 17:51:17,753 bot 12000 11656 Exception while handling an update:
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python311\Lib\site-packages\telegram\ext\_application.py", line 1234, in process_update
+    await coroutine
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python311\Lib\site-packages\telegram\ext\_basehandler.py", line 157, in handle_update
+    return await self.callback(update, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\Desktop\RepaBot\handlers\reputation.py", line 456, in handle_reputation_text
+    await handle_reputation_command(update, context)
+  File "C:\Users\Admin\Desktop\RepaBot\handlers\reputation.py", line 329, in handle_reputation_command
+    result = await process_single_reputation(update, context, line, photo_file_id, media_type, chat, user, group, is_forwarded=is_forwarded)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\Desktop\RepaBot\handlers\reputation.py", line 202, in process_single_reputation
+    success = await db.add_reputation(user.id, target_user.id, value, chat.id, comment, photo_file_id, media_type)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\Desktop\RepaBot\apps\core\models.py", line 255, in add_reputation
+    await db.execute('''
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python311\Lib\site-packages\aiosqlite\core.py", line 190, in execute
+    cursor = await self._execute(self._conn.execute, sql, parameters)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python311\Lib\site-packages\aiosqlite\core.py", line 133, in _execute
+    return await future
+           ^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python311\Lib\site-packages\aiosqlite\core.py", line 106, in run
+    result = function()
+             ^^^^^^^^^^
+sqlite3.OperationalError: no such column: value
+INFO 2026-04-18 17:51:18,271 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/sendMessage "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:51:21,191 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:51:24,965 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:51:26,452 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:51:29,647 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:51:31,640 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:51:33,660 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:51:43,791 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:51:45,574 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:51:53,838 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:51:53,959 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:51:54,538 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/sendMessage "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:52:04,084 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:52:14,216 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:52:23,706 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+ERROR 2026-04-18 17:52:23,881 bot 12000 11656 Exception while handling an update:
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python311\Lib\site-packages\telegram\ext\_application.py", line 1234, in process_update
+    await coroutine
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python311\Lib\site-packages\telegram\ext\_basehandler.py", line 157, in handle_update
+    return await self.callback(update, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\Desktop\RepaBot\handlers\reputation.py", line 456, in handle_reputation_text
+    await handle_reputation_command(update, context)
+  File "C:\Users\Admin\Desktop\RepaBot\handlers\reputation.py", line 329, in handle_reputation_command
+    result = await process_single_reputation(update, context, line, photo_file_id, media_type, chat, user, group, is_forwarded=is_forwarded)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\Desktop\RepaBot\handlers\reputation.py", line 202, in process_single_reputation
+    success = await db.add_reputation(user.id, target_user.id, value, chat.id, comment, photo_file_id, media_type)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\Desktop\RepaBot\apps\core\models.py", line 255, in add_reputation
+    await db.execute('''
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python311\Lib\site-packages\aiosqlite\core.py", line 190, in execute
+    cursor = await self._execute(self._conn.execute, sql, parameters)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python311\Lib\site-packages\aiosqlite\core.py", line 133, in _execute
+    return await future
+           ^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python311\Lib\site-packages\aiosqlite\core.py", line 106, in run
+    result = function()
+             ^^^^^^^^^^
+sqlite3.OperationalError: no such column: value
+INFO 2026-04-18 17:52:29,538 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:52:32,675 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:52:41,044 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:52:41,695 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/sendPhoto "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:52:43,682 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:52:43,809 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/answerCallbackQuery "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:52:43,942 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getChatMember "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:52:44,055 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/answerCallbackQuery "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:52:44,773 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:52:44,904 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/answerCallbackQuery "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:52:45,048 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getChatMember "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:52:45,218 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/editMessageMedia "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:52:47,446 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+ERROR 2026-04-18 17:52:47,491 bot 12000 11656 Exception while handling an update:
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python311\Lib\site-packages\telegram\ext\_application.py", line 1234, in process_update
+    await coroutine
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python311\Lib\site-packages\telegram\ext\_basehandler.py", line 157, in handle_update
+    return await self.callback(update, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\Desktop\RepaBot\handlers\reputation.py", line 456, in handle_reputation_text
+    await handle_reputation_command(update, context)
+  File "C:\Users\Admin\Desktop\RepaBot\handlers\reputation.py", line 329, in handle_reputation_command
+    result = await process_single_reputation(update, context, line, photo_file_id, media_type, chat, user, group, is_forwarded=is_forwarded)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\Desktop\RepaBot\handlers\reputation.py", line 202, in process_single_reputation
+    success = await db.add_reputation(user.id, target_user.id, value, chat.id, comment, photo_file_id, media_type)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\Desktop\RepaBot\apps\core\models.py", line 255, in add_reputation
+    await db.execute('''
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python311\Lib\site-packages\aiosqlite\core.py", line 190, in execute
+    cursor = await self._execute(self._conn.execute, sql, parameters)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python311\Lib\site-packages\aiosqlite\core.py", line 133, in _execute
+    return await future
+           ^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python311\Lib\site-packages\aiosqlite\core.py", line 106, in run
+    result = function()
+             ^^^^^^^^^^
+sqlite3.OperationalError: no such column: value
+INFO 2026-04-18 17:52:47,661 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/sendMessage "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:52:48,641 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:52:48,776 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/answerCallbackQuery "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:52:48,929 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getChatMember "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:52:49,057 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/deleteMessage "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:52:49,286 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/sendPhoto "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:52:58,770 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:53:05,807 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:53:10,224 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:53:20,359 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:53:20,557 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:53:27,907 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:53:28,729 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:53:36,596 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:53:46,756 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:53:56,878 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:54:07,044 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:54:14,507 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:54:23,109 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:54:33,231 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:54:35,987 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:54:46,112 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:54:56,251 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:55:00,556 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:55:02,054 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:55:09,353 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:55:09,854 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUserProfilePhotos "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:55:09,998 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/sendPhoto "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:55:13,792 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:55:14,443 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/sendPhoto "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:55:24,076 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:55:27,464 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:55:32,183 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:55:41,480 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:55:42,856 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:55:46,037 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:55:47,643 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:55:57,764 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:56:07,899 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:56:12,300 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:56:22,420 _client 12000 11656 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:56:33,163 bot 9984 10620 Бот запущен
+INFO 2026-04-18 17:56:33,702 _client 9984 10620 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getMe "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:56:33,755 bot 9984 10620 БД готова
+INFO 2026-04-18 17:56:33,884 _client 9984 10620 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/deleteWebhook "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:56:44,332 _client 9984 10620 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:56:50,923 _client 9984 10620 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:56:51,430 _client 9984 10620 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getChatMember "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:56:51,609 _client 9984 10620 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getChatMember "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:56:51,980 _client 9984 10620 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/sendPhoto "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:56:56,879 _client 9984 10620 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:56:57,206 _client 9984 10620 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:56:57,778 _client 9984 10620 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/answerCallbackQuery "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:56:57,925 _client 9984 10620 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getChatMember "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:56:58,051 _client 9984 10620 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/deleteMessage "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:56:58,346 _client 9984 10620 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/sendPhoto "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:57:06,549 _client 9984 10620 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:57:07,131 _client 9984 10620 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/sendMessage "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:57:07,224 _client 9984 10620 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:57:11,045 _client 9984 10620 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:57:11,306 _client 9984 10620 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/sendPhoto "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:57:13,765 _client 9984 10620 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:57:14,418 _client 9984 10620 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:57:24,363 _client 9984 10620 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+ERROR 2026-04-18 17:57:24,411 bot 9984 10620 Exception while handling an update:
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python311\Lib\site-packages\telegram\ext\_application.py", line 1234, in process_update
+    await coroutine
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python311\Lib\site-packages\telegram\ext\_basehandler.py", line 157, in handle_update
+    return await self.callback(update, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\Desktop\RepaBot\handlers\reputation.py", line 456, in handle_reputation_text
+    await handle_reputation_command(update, context)
+  File "C:\Users\Admin\Desktop\RepaBot\handlers\reputation.py", line 329, in handle_reputation_command
+    result = await process_single_reputation(update, context, line, photo_file_id, media_type, chat, user, group, is_forwarded=is_forwarded)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\Desktop\RepaBot\handlers\reputation.py", line 202, in process_single_reputation
+    success = await db.add_reputation(user.id, target_user.id, value, chat.id, comment, photo_file_id, media_type)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\Desktop\RepaBot\apps\core\models.py", line 263, in add_reputation
+    await db.execute('''
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python311\Lib\site-packages\aiosqlite\core.py", line 190, in execute
+    cursor = await self._execute(self._conn.execute, sql, parameters)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python311\Lib\site-packages\aiosqlite\core.py", line 133, in _execute
+    return await future
+           ^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python311\Lib\site-packages\aiosqlite\core.py", line 106, in run
+    result = function()
+             ^^^^^^^^^^
+sqlite3.OperationalError: no such column: value
+INFO 2026-04-18 17:57:28,343 _client 9984 10620 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:57:28,867 _client 9984 10620 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:57:37,879 _client 9984 10620 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+ERROR 2026-04-18 17:57:37,922 bot 9984 10620 Exception while handling an update:
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python311\Lib\site-packages\telegram\ext\_application.py", line 1234, in process_update
+    await coroutine
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python311\Lib\site-packages\telegram\ext\_basehandler.py", line 157, in handle_update
+    return await self.callback(update, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\Desktop\RepaBot\handlers\reputation.py", line 456, in handle_reputation_text
+    await handle_reputation_command(update, context)
+  File "C:\Users\Admin\Desktop\RepaBot\handlers\reputation.py", line 329, in handle_reputation_command
+    result = await process_single_reputation(update, context, line, photo_file_id, media_type, chat, user, group, is_forwarded=is_forwarded)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\Desktop\RepaBot\handlers\reputation.py", line 202, in process_single_reputation
+    success = await db.add_reputation(user.id, target_user.id, value, chat.id, comment, photo_file_id, media_type)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\Desktop\RepaBot\apps\core\models.py", line 263, in add_reputation
+    await db.execute('''
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python311\Lib\site-packages\aiosqlite\core.py", line 190, in execute
+    cursor = await self._execute(self._conn.execute, sql, parameters)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python311\Lib\site-packages\aiosqlite\core.py", line 133, in _execute
+    return await future
+           ^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python311\Lib\site-packages\aiosqlite\core.py", line 106, in run
+    result = function()
+             ^^^^^^^^^^
+sqlite3.OperationalError: no such column: value
+INFO 2026-04-18 17:57:38,466 _client 9984 10620 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/sendMessage "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:57:45,120 _client 9984 10620 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:57:47,042 _client 9984 10620 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:57:50,806 _client 9984 10620 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:57:58,136 _client 9984 10620 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:58:04,869 _client 9984 10620 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:58:10,069 _client 9984 10620 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:58:12,128 _client 9984 10620 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:58:15,391 _client 9984 10620 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:58:25,506 _client 9984 10620 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:58:26,495 _client 9984 10620 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:58:31,972 _client 9984 10620 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:58:32,802 _client 9984 10620 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/sendMessage "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:58:35,992 _client 9984 10620 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:58:40,105 _client 9984 10620 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:58:50,238 _client 9984 10620 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:59:00,365 _client 9984 10620 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:59:10,538 _client 9984 10620 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:59:20,651 _client 9984 10620 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:59:30,767 _client 9984 10620 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:59:40,895 _client 9984 10620 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 17:59:51,004 _client 9984 10620 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:00:01,127 _client 9984 10620 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:00:11,247 _client 9984 10620 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:03:14,768 bot 12184 7676 Бот запущен
+INFO 2026-04-18 18:03:36,249 bot 11544 10324 Бот запущен
+INFO 2026-04-18 18:03:36,799 _client 11544 10324 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getMe "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:03:36,807 bot 11544 10324 БД готова
+INFO 2026-04-18 18:03:36,932 _client 11544 10324 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/deleteWebhook "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:03:37,413 _client 11544 10324 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:03:37,452 reputation 11544 10324 создан юзер @krivskobnl
+INFO 2026-04-18 18:03:37,635 _client 11544 10324 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/sendMessage "HTTP/1.1 200 OK"
+ERROR 2026-04-18 18:03:37,677 bot 11544 10324 Exception while handling an update:
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python311\Lib\site-packages\telegram\ext\_application.py", line 1234, in process_update
+    await coroutine
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python311\Lib\site-packages\telegram\ext\_basehandler.py", line 157, in handle_update
+    return await self.callback(update, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\Desktop\RepaBot\handlers\reputation.py", line 456, in handle_reputation_text
+    await handle_reputation_command(update, context)
+  File "C:\Users\Admin\Desktop\RepaBot\handlers\reputation.py", line 329, in handle_reputation_command
+    result = await process_single_reputation(update, context, line, photo_file_id, media_type, chat, user, group, is_forwarded=is_forwarded)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\Desktop\RepaBot\handlers\reputation.py", line 202, in process_single_reputation
+    success = await db.add_reputation(user.id, target_user.id, value, chat.id, comment, photo_file_id, media_type)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\Desktop\RepaBot\apps\core\models.py", line 263, in add_reputation
+    await db.execute('''
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python311\Lib\site-packages\aiosqlite\core.py", line 190, in execute
+    cursor = await self._execute(self._conn.execute, sql, parameters)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python311\Lib\site-packages\aiosqlite\core.py", line 133, in _execute
+    return await future
+           ^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python311\Lib\site-packages\aiosqlite\core.py", line 106, in run
+    result = function()
+             ^^^^^^^^^^
+sqlite3.OperationalError: no such column: value
+INFO 2026-04-18 18:03:37,841 _client 11544 10324 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/sendMessage "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:03:47,540 _client 11544 10324 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:03:54,059 _client 11544 10324 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:03:54,938 _client 11544 10324 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/sendMessage "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:03:56,796 _client 11544 10324 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:04:03,341 _client 11544 10324 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:04:13,463 _client 11544 10324 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:04:23,584 _client 11544 10324 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:04:24,919 _client 11544 10324 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:04:31,480 _client 11544 10324 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:04:38,277 _client 11544 10324 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:04:38,722 _client 11544 10324 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:04:38,907 _client 11544 10324 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/sendMessage "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:04:46,263 _client 11544 10324 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:04:48,505 _client 11544 10324 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:04:49,199 _client 11544 10324 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/sendPhoto "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:04:50,179 _client 11544 10324 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:04:50,340 _client 11544 10324 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/answerCallbackQuery "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:04:50,532 _client 11544 10324 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getChatMember "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:04:50,675 _client 11544 10324 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/editMessageMedia "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:04:56,951 _client 11544 10324 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:05:00,041 _client 11544 10324 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:05:01,419 _client 11544 10324 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:05:05,447 _client 11544 10324 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:05:10,670 _client 11544 10324 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:05:14,184 _client 11544 10324 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:05:16,596 _client 11544 10324 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:05:18,172 _client 11544 10324 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:05:18,830 _client 11544 10324 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:05:28,947 _client 11544 10324 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:05:33,132 _client 11544 10324 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:05:43,245 _client 11544 10324 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:05:48,061 _client 11544 10324 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:05:48,318 _client 11544 10324 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:05:50,508 _client 11544 10324 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:05:57,665 _client 11544 10324 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:05:59,538 _client 11544 10324 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:06:03,744 _client 11544 10324 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:06:05,111 _client 11544 10324 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:06:11,676 _client 11544 10324 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:06:17,843 _client 11544 10324 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:06:19,812 _client 11544 10324 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+ERROR 2026-04-18 18:06:19,853 bot 11544 10324 Exception while handling an update:
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python311\Lib\site-packages\telegram\ext\_application.py", line 1234, in process_update
+    await coroutine
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python311\Lib\site-packages\telegram\ext\_basehandler.py", line 157, in handle_update
+    return await self.callback(update, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\Desktop\RepaBot\handlers\reputation.py", line 456, in handle_reputation_text
+    await handle_reputation_command(update, context)
+  File "C:\Users\Admin\Desktop\RepaBot\handlers\reputation.py", line 329, in handle_reputation_command
+    result = await process_single_reputation(update, context, line, photo_file_id, media_type, chat, user, group, is_forwarded=is_forwarded)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\Desktop\RepaBot\handlers\reputation.py", line 202, in process_single_reputation
+    success = await db.add_reputation(user.id, target_user.id, value, chat.id, comment, photo_file_id, media_type)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\Desktop\RepaBot\apps\core\models.py", line 263, in add_reputation
+    await db.execute('''
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python311\Lib\site-packages\aiosqlite\core.py", line 190, in execute
+    cursor = await self._execute(self._conn.execute, sql, parameters)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python311\Lib\site-packages\aiosqlite\core.py", line 133, in _execute
+    return await future
+           ^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python311\Lib\site-packages\aiosqlite\core.py", line 106, in run
+    result = function()
+             ^^^^^^^^^^
+sqlite3.OperationalError: no such column: value
+INFO 2026-04-18 18:06:20,341 _client 11544 10324 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/sendMessage "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:06:27,887 _client 11544 10324 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:06:32,835 _client 11544 10324 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:06:38,549 _client 11544 10324 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:06:39,079 _client 11544 10324 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:06:41,846 _client 11544 10324 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:06:42,051 _client 11544 10324 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:06:49,345 _client 11544 10324 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:06:53,249 _client 11544 10324 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:07:03,362 _client 11544 10324 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:07:13,472 _client 11544 10324 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:07:23,756 _client 11544 10324 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:07:33,875 _client 11544 10324 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:07:44,032 _client 11544 10324 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:07:54,153 _client 11544 10324 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:07:54,725 _client 11544 10324 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:07:56,044 _client 11544 10324 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:07:56,728 _client 11544 10324 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:08:06,866 _client 11544 10324 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:08:16,976 _client 11544 10324 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:08:27,107 _client 11544 10324 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:08:37,233 _client 11544 10324 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:08:47,386 _client 11544 10324 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:08:57,501 _client 11544 10324 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:08:58,898 _client 11544 10324 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:09:02,337 _client 11544 10324 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:09:07,241 _client 11544 10324 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:09:08,833 _client 11544 10324 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:09:14,026 _client 11544 10324 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:09:24,143 _client 11544 10324 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:09:30,052 _client 11544 10324 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:09:38,687 _client 11544 10324 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:09:40,531 _client 11544 10324 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:09:42,758 _client 11544 10324 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:09:45,717 _client 11544 10324 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:09:48,232 _client 11544 10324 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:09:51,743 _client 11544 10324 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:09:53,363 _client 11544 10324 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:09:53,830 _client 11544 10324 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:09:56,522 _client 11544 10324 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:09:59,046 _client 11544 10324 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:10:02,531 _client 11544 10324 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:10:10,317 _client 11544 10324 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:10:15,354 _client 11544 10324 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:10:16,221 _client 11544 10324 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:10:17,781 _client 11544 10324 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:10:24,873 _client 11544 10324 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:10:30,475 _client 11544 10324 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:10:40,593 _client 11544 10324 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:10:50,723 _client 11544 10324 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:10:51,356 _client 11544 10324 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:11:01,477 _client 11544 10324 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:11:01,748 _client 11544 10324 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:11:05,877 _client 11544 10324 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:11:14,647 bot 8868 10560 Бот запущен
+INFO 2026-04-18 18:11:15,161 _client 8868 10560 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getMe "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:11:15,169 bot 8868 10560 БД готова
+INFO 2026-04-18 18:11:15,306 _client 8868 10560 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/deleteWebhook "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:12:35,263 bot 2444 6804 Бот запущен
+INFO 2026-04-18 18:12:35,792 _client 2444 6804 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getMe "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:12:35,800 bot 2444 6804 БД готова
+INFO 2026-04-18 18:12:35,912 _client 2444 6804 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/deleteWebhook "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:12:36,685 _client 2444 6804 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+ERROR 2026-04-18 18:12:36,741 bot 2444 6804 Exception while handling an update:
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python311\Lib\site-packages\telegram\ext\_application.py", line 1234, in process_update
+    await coroutine
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python311\Lib\site-packages\telegram\ext\_basehandler.py", line 157, in handle_update
+    return await self.callback(update, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\Desktop\RepaBot\handlers\reputation.py", line 456, in handle_reputation_text
+    await handle_reputation_command(update, context)
+  File "C:\Users\Admin\Desktop\RepaBot\handlers\reputation.py", line 329, in handle_reputation_command
+    result = await process_single_reputation(update, context, line, photo_file_id, media_type, chat, user, group, is_forwarded=is_forwarded)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\Desktop\RepaBot\handlers\reputation.py", line 202, in process_single_reputation
+    success = await db.add_reputation(user.id, target_user.id, value, chat.id, comment, photo_file_id, media_type)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\Desktop\RepaBot\apps\core\models.py", line 263, in add_reputation
+    await db.execute('''
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python311\Lib\site-packages\aiosqlite\core.py", line 190, in execute
+    cursor = await self._execute(self._conn.execute, sql, parameters)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python311\Lib\site-packages\aiosqlite\core.py", line 133, in _execute
+    return await future
+           ^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python311\Lib\site-packages\aiosqlite\core.py", line 106, in run
+    result = function()
+             ^^^^^^^^^^
+sqlite3.OperationalError: no such column: value
+INFO 2026-04-18 18:12:36,911 _client 2444 6804 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/sendMessage "HTTP/1.1 200 OK"
+ERROR 2026-04-18 18:12:36,954 bot 2444 6804 Exception while handling an update:
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python311\Lib\site-packages\telegram\ext\_application.py", line 1234, in process_update
+    await coroutine
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python311\Lib\site-packages\telegram\ext\_basehandler.py", line 157, in handle_update
+    return await self.callback(update, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\Desktop\RepaBot\handlers\reputation.py", line 456, in handle_reputation_text
+    await handle_reputation_command(update, context)
+  File "C:\Users\Admin\Desktop\RepaBot\handlers\reputation.py", line 329, in handle_reputation_command
+    result = await process_single_reputation(update, context, line, photo_file_id, media_type, chat, user, group, is_forwarded=is_forwarded)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\Desktop\RepaBot\handlers\reputation.py", line 202, in process_single_reputation
+    success = await db.add_reputation(user.id, target_user.id, value, chat.id, comment, photo_file_id, media_type)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\Desktop\RepaBot\apps\core\models.py", line 263, in add_reputation
+    await db.execute('''
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python311\Lib\site-packages\aiosqlite\core.py", line 190, in execute
+    cursor = await self._execute(self._conn.execute, sql, parameters)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python311\Lib\site-packages\aiosqlite\core.py", line 133, in _execute
+    return await future
+           ^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python311\Lib\site-packages\aiosqlite\core.py", line 106, in run
+    result = function()
+             ^^^^^^^^^^
+sqlite3.OperationalError: no such column: value
+INFO 2026-04-18 18:12:37,120 _client 2444 6804 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/sendMessage "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:12:37,322 _client 2444 6804 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/sendMessage "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:12:37,480 _client 2444 6804 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/sendMessage "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:12:37,607 _client 2444 6804 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUserProfilePhotos "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:12:37,764 _client 2444 6804 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/sendPhoto "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:12:37,890 _client 2444 6804 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getChatMember "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:12:38,015 _client 2444 6804 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getChatMember "HTTP/1.1 400 Bad Request"
+ERROR 2026-04-18 18:12:38,016 subscription 2444 6804 не проверилась подписка @criptoveriv: Chat_admin_required
+Traceback (most recent call last):
+  File "C:\Users\Admin\Desktop\RepaBot\apps\core\subscription.py", line 18, in check_user_subscription
+    member = await bot.get_chat_member(chat_id=group, user_id=user_id)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python311\Lib\site-packages\telegram\ext\_extbot.py", line 1571, in get_chat_member
+    return await super().get_chat_member(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python311\Lib\site-packages\telegram\_bot.py", line 525, in decorator
+    result = await func(self, *args, **kwargs)  # skipcq: PYL-E1102
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python311\Lib\site-packages\telegram\_bot.py", line 3944, in get_chat_member
+    result = await self._post(
+             ^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python311\Lib\site-packages\telegram\_bot.py", line 613, in _post
+    return await self._do_post(
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python311\Lib\site-packages\telegram\ext\_extbot.py", line 340, in _do_post
+    return await super()._do_post(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python311\Lib\site-packages\telegram\_bot.py", line 641, in _do_post
+    return await request.post(
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python311\Lib\site-packages\telegram\request\_baserequest.py", line 200, in post
+    result = await self._request_wrapper(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python311\Lib\site-packages\telegram\request\_baserequest.py", line 379, in _request_wrapper
+    raise BadRequest(message)
+telegram.error.BadRequest: Chat_admin_required
+INFO 2026-04-18 18:12:38,329 _client 2444 6804 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getChat "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:12:38,505 _client 2444 6804 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/sendMessage "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:12:38,695 _client 2444 6804 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:12:44,107 _client 2444 6804 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:12:48,241 _client 2444 6804 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:12:50,123 _client 2444 6804 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/answerCallbackQuery "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:12:50,278 _client 2444 6804 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getChatMember "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:12:50,426 _client 2444 6804 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getChatMember "HTTP/1.1 400 Bad Request"
+ERROR 2026-04-18 18:12:50,427 subscription 2444 6804 не проверилась подписка @criptoveriv: Chat_admin_required
+Traceback (most recent call last):
+  File "C:\Users\Admin\Desktop\RepaBot\apps\core\subscription.py", line 18, in check_user_subscription
+    member = await bot.get_chat_member(chat_id=group, user_id=user_id)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python311\Lib\site-packages\telegram\ext\_extbot.py", line 1571, in get_chat_member
+    return await super().get_chat_member(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python311\Lib\site-packages\telegram\_bot.py", line 525, in decorator
+    result = await func(self, *args, **kwargs)  # skipcq: PYL-E1102
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python311\Lib\site-packages\telegram\_bot.py", line 3944, in get_chat_member
+    result = await self._post(
+             ^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python311\Lib\site-packages\telegram\_bot.py", line 613, in _post
+    return await self._do_post(
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python311\Lib\site-packages\telegram\ext\_extbot.py", line 340, in _do_post
+    return await super()._do_post(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python311\Lib\site-packages\telegram\_bot.py", line 641, in _do_post
+    return await request.post(
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python311\Lib\site-packages\telegram\request\_baserequest.py", line 200, in post
+    result = await self._request_wrapper(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python311\Lib\site-packages\telegram\request\_baserequest.py", line 379, in _request_wrapper
+    raise BadRequest(message)
+telegram.error.BadRequest: Chat_admin_required
+INFO 2026-04-18 18:12:50,571 _client 2444 6804 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getChat "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:12:50,686 _client 2444 6804 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/answerCallbackQuery "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:12:50,817 _client 2444 6804 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/editMessageText "HTTP/1.1 400 Bad Request"
+INFO 2026-04-18 18:12:50,953 _client 2444 6804 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/sendMessage "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:12:58,367 _client 2444 6804 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:13:05,175 _client 2444 6804 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:13:07,373 _client 2444 6804 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:13:08,828 _client 2444 6804 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:13:18,947 _client 2444 6804 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:13:20,423 _client 2444 6804 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:13:25,606 _client 2444 6804 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:13:34,645 _client 2444 6804 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:13:35,289 _client 2444 6804 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/sendMessage "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:13:44,836 _client 2444 6804 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:13:47,434 _client 2444 6804 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:13:57,563 _client 2444 6804 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:14:07,678 _client 2444 6804 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:14:13,624 _client 2444 6804 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+ERROR 2026-04-18 18:14:13,672 bot 2444 6804 Exception while handling an update:
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python311\Lib\site-packages\telegram\ext\_application.py", line 1234, in process_update
+    await coroutine
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python311\Lib\site-packages\telegram\ext\_basehandler.py", line 157, in handle_update
+    return await self.callback(update, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\Desktop\RepaBot\handlers\reputation.py", line 456, in handle_reputation_text
+    await handle_reputation_command(update, context)
+  File "C:\Users\Admin\Desktop\RepaBot\handlers\reputation.py", line 329, in handle_reputation_command
+    result = await process_single_reputation(update, context, line, photo_file_id, media_type, chat, user, group, is_forwarded=is_forwarded)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\Desktop\RepaBot\handlers\reputation.py", line 202, in process_single_reputation
+    success = await db.add_reputation(user.id, target_user.id, value, chat.id, comment, photo_file_id, media_type)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\Desktop\RepaBot\apps\core\models.py", line 255, in add_reputation
+    await db.execute('''
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python311\Lib\site-packages\aiosqlite\core.py", line 190, in execute
+    cursor = await self._execute(self._conn.execute, sql, parameters)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python311\Lib\site-packages\aiosqlite\core.py", line 133, in _execute
+    return await future
+           ^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python311\Lib\site-packages\aiosqlite\core.py", line 106, in run
+    result = function()
+             ^^^^^^^^^^
+sqlite3.OperationalError: no such column: value
+INFO 2026-04-18 18:14:14,236 _client 2444 6804 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/sendMessage "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:14:18,391 _client 2444 6804 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:14:20,382 _client 2444 6804 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:14:24,231 _client 2444 6804 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:14:34,355 _client 2444 6804 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:14:44,475 _client 2444 6804 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:14:47,442 _client 2444 6804 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:14:49,039 _client 2444 6804 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:14:56,808 _client 2444 6804 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:15:04,253 _client 2444 6804 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:15:05,698 _client 2444 6804 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:15:09,698 _client 2444 6804 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:15:13,273 _client 2444 6804 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:15:15,247 _client 2444 6804 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:15:25,395 _client 2444 6804 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:15:25,700 _client 2444 6804 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+ERROR 2026-04-18 18:15:25,749 bot 2444 6804 Exception while handling an update:
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python311\Lib\site-packages\telegram\ext\_application.py", line 1234, in process_update
+    await coroutine
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python311\Lib\site-packages\telegram\ext\_basehandler.py", line 157, in handle_update
+    return await self.callback(update, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\Desktop\RepaBot\handlers\reputation.py", line 456, in handle_reputation_text
+    await handle_reputation_command(update, context)
+  File "C:\Users\Admin\Desktop\RepaBot\handlers\reputation.py", line 329, in handle_reputation_command
+    result = await process_single_reputation(update, context, line, photo_file_id, media_type, chat, user, group, is_forwarded=is_forwarded)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\Desktop\RepaBot\handlers\reputation.py", line 202, in process_single_reputation
+    success = await db.add_reputation(user.id, target_user.id, value, chat.id, comment, photo_file_id, media_type)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\Desktop\RepaBot\apps\core\models.py", line 255, in add_reputation
+    await db.execute('''
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python311\Lib\site-packages\aiosqlite\core.py", line 190, in execute
+    cursor = await self._execute(self._conn.execute, sql, parameters)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python311\Lib\site-packages\aiosqlite\core.py", line 133, in _execute
+    return await future
+           ^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python311\Lib\site-packages\aiosqlite\core.py", line 106, in run
+    result = function()
+             ^^^^^^^^^^
+sqlite3.OperationalError: no such column: value
+INFO 2026-04-18 18:15:26,272 _client 2444 6804 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/sendMessage "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:15:29,202 _client 2444 6804 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:15:31,248 _client 2444 6804 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:15:41,287 _client 2444 6804 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:15:45,892 _client 2444 6804 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:15:51,896 _client 2444 6804 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:15:54,303 _client 2444 6804 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:15:58,476 _client 2444 6804 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:15:59,982 _client 2444 6804 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:16:00,805 _client 2444 6804 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:16:03,300 _client 2444 6804 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
+INFO 2026-04-18 18:16:06,347 _client 2444 6804 HTTP Request: POST https://api.telegram.org/bot8724219867:AAG8qlez2VmhtbPz52R8wgMzhb1wfyXAWqQ/getUpdates "HTTP/1.1 200 OK"
